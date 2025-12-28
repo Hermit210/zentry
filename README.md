@@ -2,7 +2,7 @@
 
 A developer-first cloud platform competitor to Google Cloud Platform, built with FastAPI backend and Supabase database.
 
-## 🚀 Quick Start Guide
+##  Quick Start Guide
 
 ### Prerequisites
 - **Python 3.11+** for the backend
@@ -67,7 +67,7 @@ powershell -ExecutionPolicy Bypass -File start-frontend.ps1
 - **API Documentation**: http://localhost:8000/docs
 - **Health Check**: http://localhost:8000/health
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────┐
@@ -91,7 +91,7 @@ powershell -ExecutionPolicy Bypass -File start-frontend.ps1
 └─────────────────────────────┘
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 zentry/
@@ -171,7 +171,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 - `GET /` - API status
 - `GET /health` - Health check with database status
 
-## 🧪 Testing the Setup
+##  Testing the Setup
 
 1. **Backend Health Check**:
    ```bash
@@ -192,7 +192,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
      -d '{"email":"test@example.com","password":"password123"}'
    ```
 
-## 🔒 Security Features
+## Security Features
 
 - **JWT Authentication** with expiration
 - **Password Hashing** with bcrypt
@@ -201,9 +201,9 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 - **Input Validation** with Pydantic
 - **SQL Injection Protection** via Supabase client
 
-## 🎯 Current Features
+##  Current Features
 
-✅ **Completed:**
+ **Completed:**
 - User registration and authentication
 - JWT-based session management
 - Project creation and management
@@ -212,15 +212,10 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 - Modern responsive UI
 - API documentation
 
-🚧 **Next Steps:**
+ **Next Steps:**
 - Real VM provisioning with KubeVirt
 - Payment integration
 - Advanced monitoring
 - Email verification
 - Password reset functionality
 
-## 🤝 Development
-
-This project is set up for easy local development without Docker. All data is stored in Supabase, and both frontend and backend support hot reloading.
-
-For production deployment, see the `infrastructure/` directory for Terraform configurations.
