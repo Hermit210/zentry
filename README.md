@@ -108,7 +108,7 @@ zentry/
 └── README.md
 ```
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 - **Next.js 14** with TypeScript
@@ -131,7 +131,7 @@ zentry/
 - **UUID** primary keys
 - **Automatic timestamps**
 
-## 🔧 Environment Variables
+##  Environment Variables
 
 ### Backend (.env)
 ```env
